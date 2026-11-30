@@ -1,6 +1,6 @@
 # DALES Build Helpers
 
-A standalone, dependency-free Python package for cached DALES builds. It only imports the Python standard library at runtime and does not depend on the DALES test framework.
+A standalone, (python) dependency-free Python package for cached DALES builds. It requires cmake, gfortran, netcdf, the whole DALES shebang to work though.
 
 Install locally:
 
